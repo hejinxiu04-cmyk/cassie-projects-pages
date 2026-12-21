@@ -1,0 +1,78 @@
+:root{--bg-primary:#fffdf1;--bg-secondary:#f1efe4;--text-primary:#29282a;--text-secondary:#524f4a;--border-subtle:#29282a38;--font-sans:Arial,"Microsoft YaHei",sans-serif;--section-gap:clamp(60px,7vw,112px)}
+.site-nav{background:#fffdf1ee}.nav-brand{font:bold 21px Arial;letter-spacing:-1px}.nav-brand:before{content:'✳';color:#208dd8;margin-right:7px}.nav-links a{font:bold 14px Arial;color:#29282a}
+#top{min-height:100svh;padding:84px 0 52px;display:grid;place-items:center;position:relative;overflow:hidden}
+.desk{width:min(92vw,132svh,1400px);aspect-ratio:1.69;position:relative;container-type:inline-size}
+.desk>*{position:absolute}
+h1{font:500 26cqw/.9 Arial;letter-spacing:-2.05cqw;left:48.9%;transform:translateX(-50%);top:0;margin:0}
+.field{bottom:5%;left:6%;font:bold 1.5cqw/1.03 Arial;letter-spacing:-.07cqw}
+.stamp{color:#ff98b6;font:10cqw/1 Arial;left:57%;top:48%;transform:rotate(12deg);pointer-events:none}
+.edge{position:absolute;bottom:16px;width:90%;display:flex;justify-content:space-between;font:12px monospace}
+#about,#contact{background:#42afe7;--text-secondary:#103246}
+.sec-title,.contact-title{font:bold clamp(44px,7vw,106px)/1 Arial;letter-spacing:-.075em}
+.avatar-ph{border:10px solid white;border-bottom-width:38px;border-radius:2px;transform:rotate(-5deg);box-shadow:0 12px 24px #1232}
+.about-future,.cursor-dot,.cursor-ring{display:none}
+.about-meta span,.timeline-sticker{background:#fffdf1;border-color:transparent}
+.timeline-title{font-weight:bold}.timeline-node{background:#29282a;color:white}
+.contact-title .serif{font-family:Georgia;color:#fffdf1}
+@media(max-width:650px){
+.nav-links{gap:14px}.nav-brand{font-size:17px}.nav-links a{font-size:13px}
+.desk{aspect-ratio:.82;width:96vw}.desk h1{top:3%}
+.stamp{font-size:16cqw;top:30%;left:68%}.field{font-size:4cqw;bottom:12%}.avatar-ph{width:170px;height:212px;margin:auto}.contact-list{grid-template-columns:66px 1fr;gap:12px}.contact-list dd{overflow-wrap:anywhere}
+}
+:root{--bg-primary:#f6f3ec;--ink:#22446a}
+.site-nav{background:#f6f3eced}
+#top,#works{background:radial-gradient(#674f3220 .6px,transparent .9px) 0 0/4px 4px}
+#about,#contact{background:#bcd5dd}
+.desk h1{font:italic 27cqw/.9 Georgia;letter-spacing:-2cqw;color:#302724}
+.mail,.note,.idcard{transition:.35s;box-shadow:0 1cqw 2cqw #39251930;color:#302724}
+.mail{width:48%;height:50%;left:24%;top:45%;background:#577888;transform:rotate(-6deg);text-align:center}
+.mail:before{content:'';position:absolute;inset:-44% 0 0;background:#577888;clip-path:polygon(0 31%,50% 0,100% 31%,100% 100%,0 100%)}
+.mail i{position:absolute;inset:-22% 8% 12%;background:repeating-linear-gradient(#fffdf7 0 3.4cqw,#e7e2da 3.4cqw 3.5cqw);padding:4cqw 0;font:italic 2.5cqw Georgia;transform:rotate(8deg);transition:.4s}
+.mail:after,.note:before,#worksGrid .timeline-card:before{content:'';position:absolute;inset:0;width:auto;height:auto;border-radius:0;background:linear-gradient(150deg,transparent 49.7%,#0001 50%,transparent 50.4%),linear-gradient(30deg,transparent 49.7%,#0001 50%,transparent 50.4%),var(--paper,#aecdd6);clip-path:polygon(0 0,50% 46%,100% 0,100% 100%,0 100%);pointer-events:none}
+.mail span,.mail b,.note:after{position:absolute;z-index:1;left:0;width:100%;bottom:18%;font:italic 5cqw/1 Georgia;letter-spacing:-.3cqw}
+.mail b{bottom:6%;font:1.2cqw sans-serif;letter-spacing:.3cqw}
+.mail:hover i{translate:0 -12%}
+.note{left:5%;top:45%;width:25%;height:27%;transform:rotate(-13deg);background:#bf8288;--paper:#efc4c6;font-size:0;text-align:center}
+.note:after{content:'Contact Me';font-size:3.4cqw;bottom:12%}
+.idcard{left:71%;top:33%;width:21%;padding:2.3cqw 1.4cqw 1.5cqw;background:#efeee5;border:.45cqw double #a7a8a2;border-radius:1cqw;transform:rotate(10deg);color:var(--ink);font:italic 1.8cqw Georgia}
+.idcard:before{content:'';position:absolute;left:40%;top:-19%;width:20%;height:22%;background:linear-gradient(90deg,#656665,#eee,#858780,#444);border-bottom:.7cqw solid #555;border-radius:.3cqw}
+.idcard strong{display:block;font:bold 2.2cqw/.86 Arial;letter-spacing:-.14cqw;margin-bottom:2cqw}
+.idcard img{float:right;width:47%;aspect-ratio:.76;object-fit:cover;border:.32cqw solid white;box-shadow:0 0 .2cqw #333;transform:rotate(4deg)}
+.idcard small{display:block;font:.9cqw monospace;margin-top:1cqw}
+.idcard footer{clear:both;background:none;color:inherit;font:1cqw monospace;padding:1.6cqw 0 0}
+.desk a:hover,.desk a:focus-visible{transform:rotate(0) translateY(-4%);z-index:3}
+@media(max-width:650px){
+.mail{width:76%;left:12%;top:31%;height:36%}.mail span{font-size:8cqw}.mail i{font-size:4cqw}.mail b{font-size:2.4cqw}
+.note{width:42%;height:20%;top:61%}.note:after{font-size:6cqw}
+.idcard{scale:1.85;left:63%;top:72%}.field{bottom:4%}
+}
+#works .works-head,#works .sec-label{display:none}
+#worksGrid{container-type:inline-size;isolation:isolate;padding:11% 0 0;margin:24px auto 0;overflow:hidden;background:#c6d88e;box-shadow:0 12px 35px #34272322}
+#worksGrid:before{display:none}
+#worksGrid:after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.24;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' width='170' height='170' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' filter='url(%23n)' d='M0 0h170v170H0z'/%3E%3C/svg%3E")}
+#worksGrid .file{padding:0;height:14cqw}
+.fileButton{display:block;position:relative;width:100%;height:100%;padding:0;border:0;background:none;color:#251b19;cursor:pointer;text-align:left}
+.fileButton:before{content:'';position:absolute;inset:0 0 -2px;background:var(--sheet);border-top:1px solid #503c38;box-shadow:0 -1.1cqw 2.4cqw #34212230}
+.fileButton span{position:absolute;left:var(--x);bottom:calc(100% - 1px);width:40%;height:7.6cqw;display:grid;place-items:center;font:500 3cqw Georgia,"Songti SC",serif;transition:.25s;isolation:isolate}
+.fileButton svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--sheet);stroke:#503c38;stroke-width:1;z-index:-1}
+.fileButton img{position:absolute;bottom:100%;left:7%;width:18%;height:10cqw;object-fit:cover;object-position:top;transform:rotate(-12deg);transform-origin:bottom;border:.65cqw solid ivory;box-shadow:0 0 1cqw #0003;transition:.25s}
+.file:nth-child(even) img{left:73%;transform:rotate(13deg)}
+.fileButton small{position:absolute;top:2cqw;left:6%;font:2cqw Georgia,serif}
+.file:nth-child(odd) small{left:auto;right:6%}
+.fileButton:is(:hover,:focus-visible) span{height:9cqw;text-decoration:underline}
+.fileButton:is(:hover,:focus-visible) img{transform:rotate(0)}
+#worksGrid .file:last-of-type{height:5cqw}
+.cover{position:relative;background:#cedd89;color:#50271e;text-align:center;font:15cqw/1.35 'Times New Roman',serif;letter-spacing:-.7cqw;margin:0}
+.cover:before{content:'';position:absolute;top:-7cqw;left:45%;width:10%;height:5cqw;border-radius:.5cqw;background:linear-gradient(#555,#111 25%,#222 85%,#000);box-shadow:0 .4cqw .5cqw #0005}
+.cover:after{content:'';position:absolute;left:48%;top:-13cqw;width:4%;height:7cqw;border:.36cqw solid #514c42;border-radius:60% 60% 15% 15%;box-shadow:inset .2cqw .1cqw white}
+@media(max-width:650px){#worksGrid .file{height:20cqw}.fileButton small{font-size:3cqw}.fileButton span{font-size:3.5cqw;height:9cqw}#worksGrid .file:last-of-type{height:7cqw}}
+.fileButton{overflow:visible}.fileButton span{white-space:nowrap}.fileButton img{pointer-events:none}
+#worksGrid .file:nth-child(n+4) img{width:auto;height:10.8cqw;max-width:19%;object-fit:contain;background:ivory;left:12%;border-width:.4cqw}
+#worksGrid .file:nth-child(4) img{left:76%}
+#projectModal .fig-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(10px,1.4vw,20px);margin-top:22px}
+#projectModal .fig-grid .tab-figure{margin:0;min-width:0;flex:1 1 220px;max-width:min(100%,360px)}
+#projectModal .fig-img{width:100%;height:auto;max-height:74svh;object-fit:contain;background:transparent;border:none}
+@media(max-width:650px){
+#worksGrid .file:nth-child(n+4) img{height:15cqw}
+#projectModal .fig-grid .tab-figure{flex-basis:100%;max-width:100%}
+}
