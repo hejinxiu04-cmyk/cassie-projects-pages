@@ -192,3 +192,14 @@ body:has(#skill-sheet[open]){overflow:hidden}
 .skill-card:nth-of-type(5){--shift:2%;--tilt:3deg}
 }
 @media(hover:none){.skill-card:hover:not(:focus-visible){transform:translateY(var(--shift)) rotate(var(--tilt))}}
+
+@media(max-width:760px), (pointer:coarse){
+ #worksGrid .fileButton img,.filmstrip img{object-fit:contain;object-position:center;background:ivory}
+ #projectModal .modal-panel{min-width:0;padding-inline:14px}
+ #pm-panes .main-shot img{height:auto;max-height:60svh}
+ .filmstrip{flex-wrap:wrap}
+ .lightbox{padding:calc(64px + env(safe-area-inset-top)) 3vw max(12px,env(safe-area-inset-bottom));overscroll-behavior:contain}
+ .lightbox img{flex:none;border-radius:0}
+ .lb-tools{top:calc(10px + env(safe-area-inset-top));width:96%;justify-content:center;gap:4px}
+ .lb-tools button{padding:9px 6px;font-size:12px;white-space:nowrap}
+}
