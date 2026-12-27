@@ -314,7 +314,28 @@ body.cursor-ready .cursor-dot,body.cursor-ready .cursor-ring{opacity:1;}
   body.cursor-ready,body.cursor-ready *{cursor:auto !important;}
 }
 </style>
-<link rel="stylesheet" href="desktop.css"></head>
+<link rel="stylesheet" href="desktop.css?v=mobile2">
+<style>
+@media(max-width:760px){
+ #top .desk{width:min(92vw,100%);min-width:0;justify-self:center}
+ #top{grid-template-columns:minmax(0,1fr)}
+ .desk .idcard img,#about .avatar-ph{object-fit:contain;background:white}
+ #about .avatar-ph{height:auto;aspect-ratio:auto}
+ #worksGrid{padding-top:13%;width:100%;max-width:100%}
+ #worksGrid .file,#worksGrid .file:last-of-type{height:30cqw}
+ #worksGrid .file .fileButton img{top:2cqw;bottom:auto;left:4%;width:27%;height:16cqw;max-width:27%;object-fit:contain;background:ivory;transform:rotate(-3deg);transform-origin:center;border:.6cqw solid ivory}
+ #worksGrid .file:nth-child(even) .fileButton img{left:69%;transform:rotate(3deg)}
+ #worksGrid .fileButton small{top:6cqw;font-size:3.2cqw}
+ #worksGrid .fileButton span{height:10cqw;font-size:3.5cqw}
+ #worksGrid .cover:before{top:-5cqw}
+}
+@media(max-width:650px){
+ #top .desk .idcard{scale:1.68;left:61%;top:72%}
+ #top .desk .note{left:4%;width:40%}
+ #top .desk h1{font-size:25cqw}
+}
+</style>
+</head>
 
 <body>
 
